@@ -1,0 +1,15 @@
+# Variables de entorno (Contiene tu API Key de DeepSeek)
+.env
+
+# Binarios o ejecutables generados por Go
+*.exe
+*.exe~
+__debug_bin
+test-go
+
+# Dependencias (aunque en Go se manejan con go.mod, a veces se crean carpetas temporales)
+vendor/
+
+# Archivos del sistema o del editor
+.DS_Store
+.vscode/
